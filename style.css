@@ -1,0 +1,20 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #b068e9;
+}
+.bg {
+  width: 920px;
+  height: 509px;
+  background-color: #ffffff;
+  margin: 280px auto;
+  border-radius: 23px;
+}
+.bg h1 {
+  text-align: center;
+
+  padding-top: 70px;
+}

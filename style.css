@@ -1,8 +1,8 @@
-* {
+/* * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-}
+} */
 body {
   background-color: #b068e9;
 }
@@ -17,4 +17,12 @@ body {
   text-align: center;
 
   padding-top: 70px;
+}
+.list {
+  text-align: center;
+  font-size: 14px;
+  line-height: 100%;
+  font-weight: 700;
+  padding-top: 16px;
+  margin: 20px;
 }
